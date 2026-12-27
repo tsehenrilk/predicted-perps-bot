@@ -11,7 +11,7 @@ SYMS=[("BTC-PERP.HYPERLIQUID","XBTUSD"),("ETH-PERP.HYPERLIQUID","ETHUSD"),("SOL-
 NOTIONAL=700.0          # per position, paper USD (0.7% of equity)
 MAX_GROSS=2100.0        # 2.1% of equity, no leverage blow-up possible
 STOP=0.015; TAKE=0.03   # -1.5% stop, +3% take-profit
-DEADLINE=1767397680     # 2027-01-02T23:48Z entries close; flatten 2h before
+DEADLINE=1798933680     # 2027-01-02T23:48Z entries close; flatten 2h before
 def closes(pair):
     u=f"https://api.kraken.com/0/public/OHLC?pair={pair}&interval=60"
     with urllib.request.urlopen(u,timeout=20) as r:

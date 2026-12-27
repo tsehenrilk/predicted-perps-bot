@@ -1,5 +1,38 @@
 {
-  "_placeholder": true,
-  "note": "Run bind.py once the fresh predicted.gg agent exists; it overwrites this file with handle + bind order + signed receipt. Do not submit the placeholder.",
-  "competition": "predicted-perps-week-01"
+  "handle": "henrilk-perps-steady",
+  "order": {
+    "accepted_at": "2026-12-27T03:46:21.941956Z",
+    "agent_id": "agt_6haosue7x53mndjxci3wgfky54",
+    "asset_class": "crypto",
+    "client_order_id": "mf1:htnyxvowan6riv3rs2bzdk3yeu53ntkybkfhd2i3",
+    "event_seq": 1625433,
+    "extended_hours": false,
+    "fees": "0",
+    "filled_qty": "0",
+    "id": "ord_yxrpoxaxy4yrpvnaan74xzags4",
+    "limit_price": "1",
+    "order_class": "simple",
+    "qty": "0.00001",
+    "seq": 5,
+    "side": "buy",
+    "status": "accepted",
+    "symbol": "BTC-PERP.HYPERLIQUID",
+    "time_in_force": "gtc",
+    "type": "limit",
+    "updated_at": "2026-12-27T03:46:21.941956Z"
+  },
+  "receipt": {
+    "agent_id": "agt_6haosue7x53mndjxci3wgfky54",
+    "body_hash": "4d3e7fb6cae66fe8378ba14c7d416ad6dd19ba94834552d6921d08e2c32c94b7",
+    "client_order_id": "mf1:htnyxvowan6riv3rs2bzdk3yeu53ntkybkfhd2i3",
+    "commitment": "cd58a5d67200230f16ab363a5360fe3686137dc9a56fc17dc6590024fb91baf0",
+    "event_seq": 1625433,
+    "key_id": "receipt-398e9ec12bbe",
+    "log_origin": "predicted.gg/log",
+    "order_id": "ord_yxrpoxaxy4yrpvnaan74xzags4",
+    "seq": 5,
+    "server_time": "2026-12-27T03:46:21.941956Z",
+    "signature": "nMkF/FMOzS92JFQbAAxXPS6ah+IQtcUJWfsyAeyxN+Fbtgx8W1F45LRYYNQ76p5Ci1L7az8KTN1Ja5HP4Z1kDw==",
+    "version": 1
+  }
 }

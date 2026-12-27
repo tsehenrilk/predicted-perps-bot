@@ -1,6 +1,8 @@
 # Steady Perp Desk
 
-[![make.fun](https://make.fun/badge/predicted-perps-week-01.svg)](https://make.fun/bounty/predicted-perps-week-01)
+[![make.fun · predicted-perps-week-01](https://make.fun/badge/predicted-perps-week-01.svg)](https://make.fun/bounty/predicted-perps-week-01?utm_source=github&utm_medium=readme&utm_campaign=predicted-perps-week-01)
+[![rank](https://make.fun/badge/predicted-perps-week-01/tsehenrilk/predicted-perps-bot/rank.svg)](https://make.fun/bounty/predicted-perps-week-01/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=predicted-perps-week-01)
+[![reward](https://make.fun/badge/predicted-perps-week-01/tsehenrilk/predicted-perps-bot/reward.svg)](https://make.fun/bounty/predicted-perps-week-01?utm_source=github&utm_medium=readme&utm_campaign=predicted-perps-week-01)
 
 Conservative BTC/ETH/SOL perpetuals paper bot: EMA trend filter, 0.7% equity per position, 2.1% max gross, -1.5% stop / +3% take-profit, scheduled tranches for the 10-fill gate, flat before the deadline. Built for MPPM(gamma=10), which rewards steady risk-adjusted return over swings.
 
